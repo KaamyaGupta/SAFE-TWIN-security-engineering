@@ -6,10 +6,6 @@ Independent development workspace for **Member 4: Security Policy Engine, Risk G
 
 This repository contains **only Member 4's `safe_twin_security_engine` package** (`ActionFirewall`, `SyntheticSandboxRehearsal`, `SafeTwinFirewallClient`, `LlmToolCallAdapter`, `DeterministicDemoAgent`, and strict Pydantic v2 proposal/decision/audit models).
 
-Other SAFE-TWIN subsystems are **not duplicated here** and remain owned by their respective team members:
-- **Member 2 (`safetwin-security-infra`, `safetwin-daemon`)**: `ExecutionGateway` (`execution_enabled=False`), `AuditIntegrityVerifier` (SHA-256 hash chain), `WindowsDpapiTokenStore`, `ScopedCredentialRegistry`, and RBAC (`authorize_request`).
-- **Member 3 (`safe-twin-core-engine`)**: `CoreEngine` multi-fidelity simulation (`F0`/`F1`/`F2`), heuristic uncertainty scoring, and policy evaluation (`POL-DEL-001`, `POL-UNC-002`, `POL-NET-003`, `POL-IAM-004`, `POL-AUD-005`).
-
 ## Structure
 
 - `src/safe_twin_security_engine/` — Core Action Firewall, sandbox rehearsal, models, and agent SDK
